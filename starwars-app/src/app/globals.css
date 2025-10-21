@@ -1,0 +1,20 @@
+:root {
+  --green-teal: #dadada;
+  --green-teal: #0ab463;
+  --pinkish-grey: #c4c4c4;
+  --emerald: #089954;
+  --emerald: #0094ff;
+  --warm-grey-75: rgba(132, 132, 132, 0.75);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  font-family: Montserrat, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f0f0f0;
+}

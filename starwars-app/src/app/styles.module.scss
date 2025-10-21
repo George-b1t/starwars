@@ -1,0 +1,25 @@
+.container {
+  width: 100%;
+  height: 100%;
+
+  margin: 0;
+  padding: 15px;
+}
+
+.content {
+  width: 100%;
+  max-width: 510px;
+
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: space-between;
+
+  .searchBox {
+    width: 40%;
+  }
+
+  .results {
+    width: 55%;
+  }
+}

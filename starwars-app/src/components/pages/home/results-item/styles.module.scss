@@ -1,0 +1,16 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 0;
+
+  p {
+    font-size: 0.5rem;
+    font-weight: 700;
+    color: #000;
+  }
+
+  button {
+    max-width: 67px;
+  }
+}

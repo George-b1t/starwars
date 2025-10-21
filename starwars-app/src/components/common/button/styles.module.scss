@@ -1,0 +1,18 @@
+.container {
+  width: 100%;
+  height: 17px;
+
+  border-radius: 10px;
+  background-color: var(--green-teal);
+  border: 1px solid var(--green-teal);
+
+  font-size: 0.435rem;
+  font-weight: 700;
+  color: #fff;
+
+  &:disabled {
+    background-color: var(--pinkish-grey);
+    border: 1px solid var(--pinkish-grey);
+    cursor: not-allowed;
+  }
+}
